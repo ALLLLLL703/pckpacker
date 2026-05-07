@@ -1,0 +1,20 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+path="res://.godot/imported/flakcannon.png-7bab3936d9844090bd1dfdb671ca90aa.ctex"
+metadata={
+"vram_texture": false
+}
+
+[deps]
+
+source_file="res:///RTRsMoeifyMod/image/cards/defect/flakcannon.png"
+dest_files=["res://.godot/imported/flakcannon.png-7bab3936d9844090bd1dfdb671ca90aa.ctex"]
+
+[params]
+
+compress/mode=0
+compress/high_quality=false
+compress/lossy_quality=1.0
+mipmaps/generate=false

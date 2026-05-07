@@ -1,0 +1,20 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+path="res://.godot/imported/smokestack.png-ad69f2b0a0d523580dc7f4023645a190.ctex"
+metadata={
+"vram_texture": false
+}
+
+[deps]
+
+source_file="res:///RTRsMoeifyMod/image/cards/defect/smokestack.png"
+dest_files=["res://.godot/imported/smokestack.png-ad69f2b0a0d523580dc7f4023645a190.ctex"]
+
+[params]
+
+compress/mode=0
+compress/high_quality=false
+compress/lossy_quality=1.0
+mipmaps/generate=false

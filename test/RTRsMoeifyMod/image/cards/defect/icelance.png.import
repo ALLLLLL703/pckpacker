@@ -1,0 +1,20 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+path="res://.godot/imported/icelance.png-3cec3c94edd5b285e5f680477724f6f6.ctex"
+metadata={
+"vram_texture": false
+}
+
+[deps]
+
+source_file="res:///RTRsMoeifyMod/image/cards/defect/icelance.png"
+dest_files=["res://.godot/imported/icelance.png-3cec3c94edd5b285e5f680477724f6f6.ctex"]
+
+[params]
+
+compress/mode=0
+compress/high_quality=false
+compress/lossy_quality=1.0
+mipmaps/generate=false

@@ -1,0 +1,20 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+path="res://.godot/imported/mod_image.png-4ddd11e85ef9591829ae77fc1d9dbb88.ctex"
+metadata={
+"vram_texture": false
+}
+
+[deps]
+
+source_file="res:///RTRsMoeifyMod/mod_image.png"
+dest_files=["res://.godot/imported/mod_image.png-4ddd11e85ef9591829ae77fc1d9dbb88.ctex"]
+
+[params]
+
+compress/mode=0
+compress/high_quality=false
+compress/lossy_quality=1.0
+mipmaps/generate=false

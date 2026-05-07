@@ -1,0 +1,20 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+path="res://.godot/imported/signalboost.png-892f015f04047b9c6da48408d102228f.ctex"
+metadata={
+"vram_texture": false
+}
+
+[deps]
+
+source_file="res:///RTRsMoeifyMod/image/cards/defect/signalboost.png"
+dest_files=["res://.godot/imported/signalboost.png-892f015f04047b9c6da48408d102228f.ctex"]
+
+[params]
+
+compress/mode=0
+compress/high_quality=false
+compress/lossy_quality=1.0
+mipmaps/generate=false

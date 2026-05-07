@@ -1,0 +1,20 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+path="res://.godot/imported/supercritical.png-41886a661dfc56d0accd0383b3a0934e.ctex"
+metadata={
+"vram_texture": false
+}
+
+[deps]
+
+source_file="res:///RTRsMoeifyMod/image/cards/defect/supercritical.png"
+dest_files=["res://.godot/imported/supercritical.png-41886a661dfc56d0accd0383b3a0934e.ctex"]
+
+[params]
+
+compress/mode=0
+compress/high_quality=false
+compress/lossy_quality=1.0
+mipmaps/generate=false
